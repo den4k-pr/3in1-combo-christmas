@@ -1,0 +1,60 @@
+/* ── 7. HOW TRAININGS WILL GO (Figma 5784:8417, 428×599) ── */
+.how {
+  position: relative;
+  height: 599px;
+  padding-top: 30px;
+  background: #fff;
+}
+.how__panel {
+  position: relative;
+  height: 539px;
+  padding-top: 36px;
+  border-radius: 68px;
+  background: linear-gradient(180deg, #30b005 0%, #114200 100%);
+  overflow: hidden;
+  isolation: isolate;
+}
+.how__panel::before { /* сніг (Figma «Rectangle 26102915», image fill cover) */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('../images/how/snow.webp') no-repeat center / 100% 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+.how__title {
+  width: 295px;
+  margin: 0 auto;
+  color: #fff;
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 35px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.how__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 22px 15px 0;
+}
+.how__item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 87px;
+  padding-left: 16px;
+  border-radius: 41px;
+  background: #fff;
+}
+.how__item--tall { height: 164px; }
+.how__icon { flex: none; width: 24px; height: 24px; }
+.how__text {
+  width: 298px;
+  color: #000;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 19px;
+}
+.how__text--wide { width: 320px; }
+.how__text p + p { margin-top: 9px; }

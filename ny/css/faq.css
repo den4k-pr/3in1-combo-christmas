@@ -1,0 +1,79 @@
+/* ── FAQS (Figma 5784:8487, 428×685) ──
+   6 сірих рядків 398×79: червоний бейдж-номер, питання, шеврон.
+   Відкритий стан: відповідь під питанням у тій самій картці, шеврон повертається на 90°.
+   Висоту відповіді анімує ny/js/faq.js. */
+.faq {
+  padding: 45px 15px;
+  background: #fff;
+}
+.faq__title {
+  height: 41px;
+  margin-bottom: 30px;
+  color: var(--red);
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 41px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.faq__list { display: flex; flex-direction: column; gap: 10px; }
+.faq__item {
+  border-radius: 20px;
+  background: var(--card); /* #f2f2f2 */
+}
+.faq__q {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 79px;
+  padding: 0 0 0 70px;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.faq__num {
+  position: absolute;
+  left: 19px;
+  top: 12px;
+  width: 33px;
+  height: 24px;
+  border-radius: 10px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 24px;
+  text-align: center;
+}
+.faq__text {
+  width: 286px;
+  color: #000;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 19px;
+  transform: translateY(1px); /* оптичний центр як у Figma */
+}
+.faq__chev {
+  position: absolute;
+  left: 363.66px;
+  top: 35.66px;
+  width: 8px;
+  height: 8px;
+  border-top: 3px solid #000;
+  border-right: 3px solid #000;
+  transform: rotate(45deg);
+  transition: transform .3s ease;
+}
+.faq__item.is-open .faq__chev { transform: rotate(135deg); }
+
+.faq__a { overflow: hidden; transition: height .35s ease; }
+.faq__item:not(.is-open) .faq__a { height: 0; }
+.faq__a p {
+  padding: 0 42px 22px 70px;
+  color: #000;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 19px;
+}
+.faq__a a { color: var(--red); font-weight: 700; }

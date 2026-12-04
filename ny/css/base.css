@@ -1,0 +1,153 @@
+/* ── BASE (новорічна версія 3in1-combo.com) ──
+   Макет Figma: кадр 428px (файл «Zubalenok», секція «03.12»).
+   .page має фіксовану ширину 428px і масштабується через zoom: var(--z)
+   (--z = min(clientWidth, 440) / 428, скрипт у <head>), тож максимум 440px.
+   Підхід і скелет — з «сука 80/css/base.css». */
+@font-face {
+  font-family: 'AA Higherup';
+  src: url('../fonts/aa_higherup.woff') format('woff'); /* латиниця, з «сука 58/fonts/aa_higherup.ttf» */
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Druk Cyr';
+  src: url('../fonts/DrukCyr-Medium.woff') format('woff'); /* латиниця, з «сука 81/fonts» */
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --red: #e11f1f;       /* заголовки, ціна */
+  --red-hot: #ff0000;   /* бейджі, рамки */
+  --ink: #111;
+  --card: #f2f2f2;      /* сірі картки */
+  --btn-red: linear-gradient(186.58deg, #ff0707 31.085%, #950000 83.658%);
+  --btn-green: linear-gradient(175.9deg, #30b005 11.596%, #114200 139.08%);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: 'Manrope', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5, p, ul, ol, figure { margin: 0; padding: 0; }
+h1, h2, h3, h4, h5 { font-weight: inherit; font-size: inherit; }
+ul, ol { list-style: none; }
+img, svg, video { display: block; max-width: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+
+.page {
+  position: relative;
+  width: 428px;
+  margin: 0 auto;
+  zoom: var(--z, 1);
+  overflow: hidden;
+  background: #fff;
+  padding-bottom: 199px; /* місце під фіксовану панель .bar (Figma «Fixed Action Bar_mobile», 199px) */
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Обгортка-посилання на офер навколо цін і бейджів: не змінює верстку,
+   робить весь вміст клікабельним (data-pay підставляє посилання оплати). */
+.pay-link { display: contents; cursor: pointer; }
+
+
+/* Ялинкові гілки з гірляндою (Figma «292607535_…»): верх і низ першого екрана */
+.ny-garland {
+  position: absolute;
+  width: 469px;
+  height: 234px;
+  object-fit: cover;
+  pointer-events: none;
+}
+.ny-garland--flip { transform: rotate(180deg); }
+
+/* Довіра «61 000 women train with us» (однакова в обох hero) */
+.ny-trust {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  height: 33px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .21);
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 20px;
+  color: #000;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ny-trust__ava { width: 45px; height: 18.16px; margin: 0 7px 0 15px; }
+.ny-stars { display: flex; gap: 1px; margin-right: 8px; }
+.ny-stars i {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  background: #00d157;
+}
+.ny-stars i:last-child { background: linear-gradient(90deg, #00d157 50%, #d9d9d9 50%); }
+.ny-stars i::after {
+  content: '';
+  position: absolute;
+  left: 2.88px; top: 3px;
+  width: 6.25px; height: 6px;
+  background: url('../images/common/star.svg') no-repeat center / contain;
+}
+
+/* Червона CTA-кнопка з «снігом» (Figma «Button» 320×76) */
+.ny-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  overflow: hidden;
+  border-radius: 130.34px;
+  background: var(--btn-red);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .33);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  isolation: isolate;
+}
+.ny-btn--green { background: var(--btn-green); }
+.ny-btn--green::before { inset: 0; left: 0; top: 0; width: auto; height: auto; opacity: .48; border-radius: inherit; } /* сніг на всю кнопку, 48% */
+.ny-btn::before { /* сніжинки (Figma «44476217_17053641») */
+  content: '';
+  position: absolute;
+  left: -152px; top: -89px;
+  width: 479px; height: 301px;
+  background: url('../images/common/snow-btn.webp') no-repeat center / cover;
+  pointer-events: none;
+  z-index: -1;
+}
+.ny-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, .58);
+  pointer-events: none;
+}
+.ny-btn b { font-weight: 700; font-size: 32px; line-height: 29px; }
+.ny-btn small { font-weight: 700; font-size: 12px; line-height: 12px; }
+
+/* Пульсація CTA (як .anim-bounce у «сука 82») */
+@keyframes ny-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+.ny-pulse { animation: ny-pulse 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ny-pulse { animation: none; } }

@@ -1,0 +1,60 @@
+/* ── FIXED ACTION BAR (Figma 5784:8586 «Fixed Action Bar_mobile», 428×199) ──
+   Скелет з «сука 80/css/bar.css»: фіксована знизу, ширина як .page (428 × zoom), по центру.
+   .bar.default — схована, .bar.fixed — показана (ny/js/bar.js, прокрутка > 200px). */
+.bar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 100;
+  width: 428px;
+  margin: 0 auto;
+  zoom: var(--z, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 24px 60px;
+  border-radius: 32px 32px 0 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .35) 0%, rgba(255, 255, 255, .7) 100%);
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px); /* як у «сука 80»: щоб текст під панеллю не заважав читати таймер */
+  box-shadow: 0 -5px 18px rgba(0, 0, 0, .25);
+  font-family: 'Source Sans 3', sans-serif;
+  transition: transform .3s ease;
+}
+.bar.default { transform: translateY(calc(100% + 50px)); }
+.bar.fixed { transform: none; }
+.bar__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.bar__label {
+  font-size: 20px;
+  line-height: 20px;
+  color: #000;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.bar__timer { display: flex; align-items: center; justify-content: center; gap: 8px; width: 137.26px; }
+.bar__num {
+  padding: 10px 8px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(27, 27, 27, .55) 0%, rgba(62, 62, 62, .55) 100%);
+  color: #fff;
+  font-size: 20px;
+  line-height: 20px;
+  text-align: center;
+}
+.bar__colon { width: 2.628px; height: 8.226px; }
+.bar__btn {
+  width: 100%;
+  gap: 4px;
+  padding: 14px 17px;
+  border-radius: 130.34px;
+  background: linear-gradient(184.46deg, #ff0707 31.085%, #950000 83.658%);
+  font-family: 'Manrope', sans-serif;
+}
+.bar__btn::before { inset: 0; left: 0; top: 0; width: auto; height: auto; opacity: .5; border-radius: inherit; } /* сніг на всю кнопку, 50% */
+.bar__btn b { font-size: 22px; line-height: 19px; } /* у Figma — контур тексту «Union» 214×19 */
+.bar__btn small { font-size: 10px; line-height: 10px; }

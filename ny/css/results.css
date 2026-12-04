@@ -1,0 +1,80 @@
+/* ── 6. WHAT RESULTS WILL YOU ACHIEVE (Figma 5784:8369, 428×938) ── */
+.res {
+  position: relative;
+  height: 938px;
+  padding-top: 35.5px;
+  overflow: hidden;
+  background: #fff;
+}
+.res__title {
+  position: relative;
+  width: 332px;
+  margin: 0 auto;
+  color: var(--red);
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 35px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.res__photo { /* Figma «фото на сайт 2»: 471×643 з x=50; праву частину за краєм кадру обрізано у файлі */
+  position: absolute;
+  left: 50px;
+  top: 270.7px;
+  width: 378px;
+  height: 643px;
+}
+.res__list {
+  position: absolute;
+  left: 15px;
+  top: 196px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.res__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 219px;
+  height: 82px;
+  padding-left: 24px;
+  border: 1px solid #fff;
+  border-radius: 35px;
+  background: rgba(229, 229, 229, .59);
+  -webkit-backdrop-filter: blur(2.25px);
+  backdrop-filter: blur(2.25px);
+  color: #000;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 19px;
+}
+.res__item--sm { font-size: 13px; }
+.res__item p { width: var(--w); }
+.res__item b { font-weight: 700; }
+.res__ico { /* іконки різної висоти, центр по осі x = 35px від краю плашки */
+  flex: none;
+  display: flex;
+  justify-content: center;
+  width: 22px;
+}
+.res__decor { position: absolute; inset: 0; pointer-events: none; }
+.res__fir { /* Figma «390582213_…»: гілка, повернута на -90° (ліва ще й віддзеркалена) */
+  position: absolute;
+  width: 318px;
+  height: 178.875px;
+  object-fit: cover;
+  transform: rotate(-90deg) scaleY(-1);
+}
+.res__fir--r {
+  width: 334px;
+  height: 187.875px;
+  transform: rotate(-90deg);
+}
+.res__blur { /* білі розмиті плями, що ховають обрізані кінці гілок */
+  position: absolute;
+  width: 57px;
+  height: 39px;
+  background: #fff;
+  filter: blur(5.9px);
+}

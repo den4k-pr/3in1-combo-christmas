@@ -1,0 +1,67 @@
+/* ── 12-month subscription is a must-have (Figma 5784:8144, 428×1214) ──
+   Ялинкові гілки по краях (fir-l / fir-r) лежать поверх карток, як у Figma. */
+.mh {
+  position: relative;
+  height: 1214px;
+  padding-top: 50px;
+  background: #fff;
+}
+.mh__title {
+  width: 353px;
+  margin-left: 33px;
+  color: var(--red);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 30px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.mh__list {
+  position: absolute;
+  left: 10px;
+  top: 188px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 398px;
+}
+.mh__item {
+  position: relative;
+  height: 150px;
+  border-radius: 50px;
+  background: rgba(217, 217, 217, .35);
+}
+.mh__item--1 { margin-bottom: 1px; }
+.mh__item--4, .mh__item--5 { left: 1px; }
+
+.mh__text {
+  position: absolute;
+  top: calc(50% + var(--dy, 0px));
+  transform: translateY(-50%);
+  color: #000;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 19px;
+}
+.mh__text b { font-weight: 700; }
+.mh__item--2 .mh__text, .mh__item--3 .mh__text { font-weight: 400; }
+
+.mh__item--1 .mh__text { left: 25px; width: 190px; --dy: -.25px; }
+.mh__item--2 .mh__text { left: 217px; width: 164px; --dy: -1.25px; }
+.mh__item--3 .mh__text { left: 25px; width: 205px; --dy: -.25px; }
+.mh__item--4 .mh__text { left: 188px; width: 190px; --dy: -1.25px; }
+.mh__item--5 .mh__text { left: 25px; width: 210px; --dy: -.25px; }
+.mh__item--6 .mh__text { left: 214px; width: 159px; --dy: -3px; }
+
+.mh__img { position: absolute; pointer-events: none; }
+.mh__item--1 .mh__img { left: 198px; top: -54px; width: 200px; height: 205px; }
+.mh__item--2 .mh__img { left: 2px; top: 3px; width: 203px; height: 136px; }
+.mh__item--3 .mh__img { left: 220px; top: -14px; width: 139px; height: 164px; }
+.mh__item--4 .mh__img { left: 22px; top: -16px; width: 208px; height: 166px; }
+.mh__item--5 .mh__img { left: 228px; top: -11px; width: 163px; height: 161px; }
+.mh__item--6 .mh__img { left: 41px; top: -16px; width: 172px; height: 165px; }
+
+.mh__fir { position: absolute; top: 90px; height: 1110px; pointer-events: none; }
+.mh__fir--l { left: 0; width: 69px; }
+.mh__fir--r { left: 348px; width: 80px; }

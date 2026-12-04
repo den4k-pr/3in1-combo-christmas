@@ -1,0 +1,74 @@
+/* ── Guarantee (Figma 5784:8223, 428×389) ──
+   Шрифт заголовка плашки — General Sans 400 (Fontshare, локально в ny/fonts),
+   нотатка — Helvetica Neue (системний). */
+@font-face {
+  font-family: 'General Sans';
+  src: url('../fonts/general-sans-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+.gua {
+  position: relative;
+  height: 389px;
+  padding: 45px 15px;
+  background: #fff;
+}
+.gua__card {
+  position: relative;
+  width: 398px;
+  height: 299px;
+  border: 1px solid #fff;
+  border-radius: 41px;
+  background: rgba(255, 255, 255, .46);
+  box-shadow: 0 2px 41px rgba(84, 62, 18, .22);
+  -webkit-backdrop-filter: blur(1.85px);
+  backdrop-filter: blur(1.85px);
+}
+/* позиції всередині — від внутрішнього краю (рамка 1px) */
+.gua__title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 37.5px;
+  color: var(--red);
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 35px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.gua__plate {
+  position: absolute;
+  left: 8px;
+  top: 91px;
+  width: 379px;
+  height: 175px;
+  border-radius: 23px;
+  background:
+    url("data:image/svg+xml;utf8,<svg viewBox='0 0 379 175' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23g)' opacity='0.3'/><defs><radialGradient id='g' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-1.1246 22.575 -20.333 -2.4527 201.31 36.75)'><stop stop-color='white' offset='0'/><stop stop-color='white' stop-opacity='0' offset='1'/></radialGradient></defs></svg>") 0 0 / 100% 100% no-repeat,
+    linear-gradient(269.37deg, #e7bf73 6.7%, #fff2af 46.03%, #d2b988 98.77%);
+  color: #4d4837;
+  text-transform: uppercase;
+}
+.gua__seal { position: absolute; left: 5px; top: 40.7px; width: 102px; height: 102px; }
+.gua__head {
+  position: absolute;
+  left: 115px;
+  top: 40px; /* верх великих літер — 45px, як у Figma */
+  width: 233px;
+  font-family: 'General Sans', 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 28px;
+}
+.gua__note {
+  position: absolute;
+  left: 115px;
+  top: 108px; /* верх великих літер — 112px */
+  width: 240px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18px;
+}

@@ -1,0 +1,250 @@
+/* ── HERO (перший екран), 428×760 ──
+   A — «Christmas Offer» (Figma 5784:7919), B — «From limited mobility…» (Figma 5784:7807).
+   Постер-композиція: елементи стоять за координатами кадру Figma (px), як hero у «сука 80». */
+.hero {
+  position: relative;
+  height: 760px;
+  overflow: hidden;
+  background: #fff;
+}
+.hero > * { position: absolute; }
+.hero .pay-link > *,
+.hero h1 > span { position: absolute; }
+
+/* ялинкові гілки: низ під фото, верх над заголовком */
+.hero__gl-bot { left: -17px; top: 588px; z-index: 0; }
+.hero__gl-top { left: -20px; top: -74px; z-index: 5; }
+
+.hero__globe { z-index: 1; }
+.hero__cta { z-index: 6; left: 54px; top: 636px; width: 320px; height: 76px; }
+.hero__trust { z-index: 6; left: 71px; top: 720px; width: 305px; }
+
+/* ============ A: Christmas Offer ============ */
+.hero--a .hero__globe { left: 28px; top: 240px; width: 394px; height: 400px; }
+.hero--a .hero__cta { left: 65px; }
+
+.ha__title { display: contents; }
+.ha__offer {
+  z-index: 2;
+  left: 45px; top: 74px;
+  width: 359px;
+  font-family: 'AA Higherup', 'Bebas Neue', sans-serif;
+  font-size: 96px;
+  line-height: 96px;
+  color: var(--red);
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ha__sub {
+  z-index: 2;
+  left: 48px; top: 160px;
+  width: 356px;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 30px;
+  color: var(--ink);
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ha__badge { /* «3-in-1», повернута на −2.21° */
+  z-index: 6;
+  left: 161.5px; top: 135.3px;
+  width: 126.46px; height: 31.66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: var(--red-hot);
+  box-shadow: inset 0 0 13px rgba(255, 255, 255, .6);
+  filter: drop-shadow(0 -5px 9.35px rgba(0, 0, 0, .25)) drop-shadow(0 14px 9.3px rgba(0, 0, 0, .25));
+  transform: rotate(-2.21deg);
+  color: #fff;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 18px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ha__sale {
+  z-index: 3;
+  left: 23px; top: 212px;
+  width: 123px;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 21px;
+  color: var(--red);
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 0 0 30px #fff;
+}
+.ha__new {
+  z-index: 3;
+  left: 18px; top: 235px;
+  width: 135px; height: 44px;
+  border-radius: 8px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+}
+.ha__old {
+  z-index: 2;
+  left: 30px; top: 254px;
+  width: 110px; height: 59px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 8px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .1);
+  box-shadow: 0 0 23px rgba(54, 3, 3, .39), inset 0 0 13px rgba(255, 255, 255, .6);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  color: var(--red-hot);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 22px;
+  white-space: nowrap;
+}
+.ha__old s { text-decoration-color: #000; text-decoration-thickness: 2px; }
+.ha__access {
+  z-index: 3;
+  left: 265px; top: 445px;
+  width: 148px; height: 67px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--red-hot);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .6);
+  -webkit-backdrop-filter: blur(10.5px);
+  backdrop-filter: blur(10.5px);
+  color: var(--red-hot);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 24px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* «Offer ends in» + таймер (ny/js/timer.js, 30-хв цикл) */
+.hero__ends {
+  z-index: 3;
+  left: 155px; top: 532px;
+  width: 138px; height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, .4);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 14px;
+  text-transform: uppercase;
+  text-shadow: 0 0 30px #fff;
+  white-space: nowrap;
+}
+.hero__timer {
+  z-index: 3;
+  left: 119px; top: 570px;
+  display: flex;
+  gap: 6px;
+}
+.hero__cell { display: flex; flex-direction: column; align-items: center; gap: 5px; width: 67px; }
+.hero__num {
+  width: 67px; height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 3px;
+  border-radius: 150px;
+  background: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px;
+  line-height: 35px;
+  color: #000;
+}
+.hero__lbl {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 10px;
+  color: #000;
+}
+
+/* ============ B: From limited mobility… ============ */
+.hb__gl-top { z-index: 5; left: -20px; top: -74px; width: 469px; height: 179px; overflow: hidden; }
+.hb__gl-top .ny-garland { position: static; }
+.hero--b .hero__globe { left: 9.5px; top: 231px; width: 408px; height: 396px; }
+
+.hb__title { display: contents; }
+.hb__from, .hb__to {
+  position: absolute;
+  z-index: 6;
+  font-family: 'Courgette', cursive;
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 32px;
+  color: var(--red);
+  text-align: center;
+  text-transform: none;
+}
+.hb__from { left: 136px; top: 69.5px; width: 155px; text-shadow: 0 4px 13px rgba(0, 0, 0, .44); }
+.hb__to { left: -4px; top: 36.5px; width: 84px; /* відносно .hb__main (7, 94.5) */ text-shadow: 0 4px 4px rgba(0, 0, 0, .47); }
+.hb__main {
+  z-index: 4;
+  left: 7px; top: 94.5px;
+  width: 413px;
+  font-family: 'Druk Cyr', 'Anton', sans-serif;
+  font-weight: 500;
+  font-size: 68px;
+  line-height: 60px;
+  color: var(--ink);
+  text-align: center;
+  text-transform: uppercase;
+}
+.hb__main em { display: block; font-style: normal; color: #088d0a; }
+
+.hb__new, .hb__old {
+  z-index: 3;
+  top: 567px;
+  height: 60px;
+  border-radius: 10px;
+  text-align: center;
+}
+.hb__new { z-index: 4; left: 91px; width: 134px; background: var(--red); color: #fff; }
+.hb__old { left: 207px; width: 130px; background: rgba(255, 255, 255, .8); box-shadow: 0 0 19.6px rgba(0, 0, 0, .46); color: #000; }
+.hb__lbl {
+  position: absolute;
+  left: 0; right: 0; top: 2px;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 21px;
+  text-transform: uppercase;
+  text-shadow: 0 0 30px #fff;
+}
+.hb__old .hb__lbl { left: 14.8px; }
+.hb__price {
+  position: absolute;
+  left: 0; right: 0; top: 21px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 31.5px;
+  white-space: nowrap;
+}
+.hb__old .hb__price {
+  left: 13.5px;
+  font-size: 32px;
+  text-decoration: line-through;
+  text-decoration-color: var(--red-hot);
+  text-decoration-thickness: 3px;
+}

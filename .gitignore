@@ -1,0 +1,9 @@
+# публікуємо тільки сайт: index.html, index-b.html, ny/
+.claude/
+_t/
+_dev/
+src/
+tools/
+.htaccess
+.DS_Store
+__pycache__/

@@ -1,0 +1,94 @@
+/* ── What courses are included? (Figma 5784:8001, 428×826) ──
+   Телефони і прев’ю відео — зведені з шарів Figma картинки (×2);
+   ялинкові гілки по краях — декор-картинки (fir-l / fir-r). */
+.crs {
+  position: relative;
+  height: 826px;
+  padding-top: 47px;
+  background: #fff;
+}
+
+.crs__fir { position: absolute; pointer-events: none; }
+.crs__fir--l { left: 0; top: 130px; width: 69px; height: 672px; }
+.crs__fir--r { left: 355px; top: 110px; width: 73px; height: 683px; }
+
+.crs__title {
+  position: relative;
+  width: 286px;
+  margin: 0 auto;
+  color: var(--red);
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 35px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.crs__list {
+  position: absolute;
+  left: 15px;
+  top: 138px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 398px;
+}
+
+.crs__card {
+  position: relative;
+  height: 200px;
+  border-radius: 50px;
+  background: rgba(217, 217, 217, .35);
+}
+/* у Figma друга картка має два шари сірого (0.35 + 0.35) */
+.crs__card--2 { background: rgba(217, 217, 217, .5775); }
+
+.crs__text { position: absolute; }
+.crs__card--1 .crs__text { left: 28px; top: 43.5px; width: 228px; }
+.crs__card--2 .crs__text { left: 17px; top: 48.5px; width: 237px; }
+.crs__card--3 .crs__text { left: 16px; top: 35.5px; width: 244px; }
+
+.crs__name {
+  color: #ffab1a;
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+.crs__card--2 .crs__name { font-weight: 700; }
+
+.crs__ul {
+  margin-left: 1px; /* знак ✓ у браузері вужчий, ніж у Figma: вирівнює текст пунктів */
+  color: #000;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 19px;
+}
+.crs__card--1 .crs__ul { margin-top: 17.25px; }
+.crs__card--2 .crs__ul { margin-top: 13.25px; }
+.crs__card--3 .crs__ul { margin-top: 15.25px; }
+
+/* прев’ю відео */
+.crs__v { position: absolute; box-shadow: 0 4px 7px rgba(0, 0, 0, .21); }
+.crs__v--sh { border-radius: 6px; }
+.crs__v--m { width: 72.705px; height: 40.605px; border-radius: 7px; }
+
+.crs__card--1 .crs__v { left: 316px; width: 74px; height: 40px; }
+.crs__card--1 .crs__v:nth-of-type(1) { top: 39px; }
+.crs__card--1 .crs__v:nth-of-type(2) { top: 83px; height: 41px; }
+.crs__card--1 .crs__v:nth-of-type(3) { top: 128px; }
+
+.crs__card--2 .crs__v:nth-of-type(1) { left: 312px; top: 34px; width: 77.55px; height: 41.256px; }
+.crs__card--2 .crs__v:nth-of-type(2) { left: 317px; top: 77.69px; }
+.crs__card--2 .crs__v:nth-of-type(3) { left: 317px; top: 121.27px; }
+
+.crs__card--3 .crs__v { left: 316px; }
+.crs__card--3 .crs__v:nth-of-type(1) { top: 36px; }
+.crs__card--3 .crs__v:nth-of-type(2) { top: 79px; }
+.crs__card--3 .crs__v:nth-of-type(3) { top: 122px; }
+
+/* телефони */
+.crs__phone { position: absolute; }
+.crs__card--1 .crs__phone { left: 250px; top: 30px; width: 99.93px; height: 149px; }
+.crs__card--2 .crs__phone { left: 256px; top: 25.84px; width: 94.571px; height: 147.33px; }
+.crs__card--3 .crs__phone { left: 250px; top: 25px; width: 102px; height: 153px; }

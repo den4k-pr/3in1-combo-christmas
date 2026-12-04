@@ -1,0 +1,85 @@
+/* ── Limited offer / Special bonus (Figma 5784:7880, 428×324) ──
+   Книга, ноутбук і трекер — одна зведена картинка (маска картки Figma). */
+.bon {
+  position: relative;
+  height: 324px;
+  padding: 45px 15px;
+  background: #fff;
+}
+.bon__title {
+  color: #cc1313;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 30px;
+  margin-left: 106px; /* як у Figma: блок тексту з пробілом у кінці, тож не по центру */
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.bon__card {
+  position: relative;
+  width: 398px;
+  height: 170px;
+  margin-top: 13px;
+  border-radius: 25px;
+  background:
+    url("data:image/svg+xml;utf8,<svg viewBox='0 0 398 170' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23g)' opacity='0.15'/><defs><radialGradient id='g' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-26.154 18.7 -42.963 -10.963 324.09 38.857)'><stop stop-color='white' offset='0'/><stop stop-color='white' stop-opacity='0' offset='1'/></radialGradient></defs></svg>") 0 0 / 100% 100% no-repeat,
+    linear-gradient(180deg, #fc0808 0%, #920101 100%);
+  box-shadow: inset 0 0 27px rgba(0, 0, 0, .31);
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.bon__img {
+  position: absolute;
+  left: 180px;
+  top: 0;
+  width: 218px;
+  height: 191px;
+  pointer-events: none;
+}
+.bon__pill {
+  position: absolute;
+  left: 11px;
+  top: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 115px;
+  height: 32px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: inset 0 0 27px rgba(0, 0, 0, .31);
+  color: #f00;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 16px;
+  white-space: nowrap;
+}
+.bon__gift { position: absolute; }
+.bon__gift--1 { left: 137.87px; top: 123.56px; width: 35.8px; height: 34.95px; } /* картинки з полями ~4px */
+.bon__gift--2 { left: 349.39px; top: 133.08px; width: 42.88px; height: 42.14px; }
+.bon__sub {
+  position: absolute;
+  left: 11px;
+  top: 89.5px;
+  width: 213px;
+  font-size: 14px;
+  line-height: 19px;
+  text-transform: none;
+}
+.bon__now {
+  position: absolute;
+  left: 11px;
+  top: 54px;
+  width: 285px;
+  font-size: 24px;
+  line-height: 24px;
+}
+.bon__head {
+  position: absolute;
+  left: 11px;
+  top: 13px;
+  font-size: 35px;
+  line-height: 35px;
+  white-space: nowrap;
+}

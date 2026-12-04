@@ -1,0 +1,82 @@
+/* ── REVIEWS (Figma 5784:8442, 428×499) ──
+   Картки 379×236 зі скрінами чатів (Swiper 11, slidesPerView: auto),
+   смуга прогресу зліва знизу, кнопки ← / → справа. */
+.rv {
+  position: relative;
+  padding: 45px 0;
+  background: #fff;
+}
+.rv__title {
+  color: var(--red);
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 35px;
+  letter-spacing: -0.35px;
+  text-align: center;
+  text-transform: uppercase;
+  transform: translateX(-0.5px);
+}
+/* поля зверху/знизу — щоб тінь карток не обрізалась overflow: hidden */
+.rv__swiper {
+  margin: 16px 0 -20px;
+  padding: 20px 0;
+}
+.rv__card {
+  position: relative;
+  width: 379px;
+  height: 236.172px;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, .2);
+  overflow: hidden;
+}
+.rv__img { position: absolute; }
+.rv__img--1 { left: 20px; top: 19px; width: 340px; height: 201px; }
+.rv__img--2 { left: 0; top: 0; width: 379px; height: 236px; border-radius: 31px; }
+.rv__img--3 { left: 6px; top: 30px; width: 367px; height: 176px; }
+.rv__img--4 { left: 3px; top: 46px; width: 373px; height: 145px; }
+/* червоні підкреслення поверх скріна (Figma Line 80–89) */
+.rv__ul {
+  position: absolute;
+  height: 1px;
+  background: #f00;
+  pointer-events: none;
+}
+.rv__controls {
+  position: relative;
+  height: 69.231px;
+  margin-top: 32.6px;
+}
+.rv__bar {
+  position: absolute;
+  left: 24px;
+  top: 35.23px;
+  width: 200px;
+  height: 3px;
+  border-radius: 100px;
+  background: rgba(245, 1, 1, .2);
+  overflow: hidden;
+}
+.rv__fill {
+  display: block;
+  width: 25%;
+  height: 100%;
+  border-radius: 100px;
+  background: #f50101;
+  transition: width .3s;
+}
+.rv__arrow {
+  position: absolute;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 69.231px;
+  height: 69.231px;
+  border-radius: 50%;
+  -webkit-tap-highlight-color: transparent;
+}
+.rv__arrow svg { width: 23.08px; height: 7.7px; }
+.rv__arrow--prev { left: 254px; background: #242424; }
+.rv__arrow--next { left: 334.77px; background: linear-gradient(180deg, #f00 0%, #4c0000 100%); }
+.rv__arrow.swiper-button-disabled { opacity: .5; cursor: default; }
